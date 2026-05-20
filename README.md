@@ -4,7 +4,7 @@ Informatieve website voor **Dorpswinkel De Sluis** in Zoutkamp. De site is gemaa
 
 ## Huidige versie
 
-**DWDS.0.0.0D**
+**DWDS.0.0.1D**
 
 Het versienummer staat centraal in `script.js` als `SITE_VERSION` en wordt automatisch in de footer geplaatst.
 

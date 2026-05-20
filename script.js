@@ -8,7 +8,7 @@ const currentYear = document.querySelector('[data-current-year]');
 const siteVersion = document.querySelector('[data-site-version]');
 const backToTop = document.querySelector('[data-back-to-top]');
 
-const SITE_VERSION = 'DWDS.0.0.0D';
+const SITE_VERSION = 'DWDS.0.0.1D';
 
 const hoursByDay = {
   0: { label: '09:00 - 16:00', open: '09:00', close: '16:00' },
